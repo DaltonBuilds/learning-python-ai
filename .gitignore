@@ -4,6 +4,9 @@
 *.bin
 *.pth
 
+# Large document files
+*.pdf
+
 # Model directories
 models/
 
